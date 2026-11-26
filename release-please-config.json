@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "bootstrap-sha": "c7d1f354b9f5e9e047f2cb299da3fa924e37dbf0",
+  "include-component-in-tag": false,
+  "bump-minor-pre-major": true,
+  "packages": {
+    ".": {
+      "release-type": "rust",
+      "package-name": "zed_super",
+      "changelog-path": "CHANGELOG.md",
+      "extra-files": [{ "type": "toml", "path": "extension.toml", "jsonpath": "$.version" }]
+    }
+  }
+}
